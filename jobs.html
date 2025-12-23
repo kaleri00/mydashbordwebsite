@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Listings | Job Dashboard</title>
+  <meta name="description" content="Browse interactive job listings. Filter by title, company, location and job type.">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">JD</span>
+        <span class="brand-text">
+          <span class="brand-title">JobDashboard</span>
+          <span class="brand-subtitle">Recruiter & Talent Hub</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="jobs.html" class="nav-link active">Jobs</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section jobs-intro">
+      <div class="container">
+        <header class="section-header align-left">
+          <h1>Open roles</h1>
+          <p>Search and filter roles across teams, locations, and work styles.</p>
+        </header>
+      </div>
+    </section>
+
+    <!-- SEARCH & FILTERS -->
+    <section class="section jobs-controls" aria-label="Job search and filters">
+      <div class="container">
+        <div class="filters-grid">
+          <div class="filter-group full-width-mobile">
+            <label for="job-search" class="filter-label">Search</label>
+            <div class="input-with-icon">
+              <span class="input-icon" aria-hidden="true">🔍</span>
+              <input
+                type="text"
+                id="job-search"
+                placeholder="Search by job title or company"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label for="location-filter" class="filter-label">Location</label>
+            <select id="location-filter">
+              <option value="all">All locations</option>
+              <option value="Remote">Remote</option>
+              <option value="New York, NY">New York, NY</option>
+              <option value="San Francisco, CA">San Francisco, CA</option>
+              <option value="Austin, TX">Austin, TX</option>
+              <option value="London, UK">London, UK</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="type-filter" class="filter-label">Job type</label>
+            <select id="type-filter">
+              <option value="all">All types</option>
+              <option value="Full-time">Full-time</option>
+              <option value="Part-time">Part-time</option>
+              <option value="Contract">Contract</option>
+            </select>
+          </div>
+
+          <div class="filter-group align-end full-width-mobile">
+            <button id="clear-filters" class="btn btn-outline btn-full">Clear filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOB LISTINGS -->
+    <section id="jobs" class="section jobs-list-section">
+      <div class="container">
+        <div class="jobs-header-row">
+          <h2>Highlighted roles</h2>
+          <p class="jobs-count" aria-live="polite"></p>
+        </div>
+
+        <div class="jobs-grid">
+          <!-- JOB CARD 1 -->
+          <article
+            class="job-card"
+            data-location="Remote"
+            data-type="Full-time"
+            data-description="Lead the frontend architecture for a fast-growing SaaS platform. Work closely with design, product, and backend teams to ship performant, accessible UI."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-techpulse.svg" alt="TechPulse Labs logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Senior Frontend Engineer</h3>
+                <p class="company">TechPulse Labs</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill pill-remote">Remote</span>
+              <span class="pill pill-primary">Full-time</span>
+            </p>
+            <p class="job-snippet">
+              Own the web experience for analytics dashboards used by thousands of customers.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">Remote · Global</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+
+          <!-- JOB CARD 2 -->
+          <article
+            class="job-card"
+            data-location="New York, NY"
+            data-type="Full-time"
+            data-description="Partner with product and engineering leadership to deliver a world-class consumer fintech app. Youll shape roadmap, mentor engineers, and drive frontend best practices."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-finpath.svg" alt="FinPath logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Engineering Manager, Web</h3>
+                <p class="company">FinPath</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill">New York, NY</span>
+              <span class="pill pill-primary">Full-time</span>
+            </p>
+            <p class="job-snippet">
+              Lead a multi-disciplinary squad building new money management experiences.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">New York, NY · Hybrid</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+
+          <!-- JOB CARD 3 -->
+          <article
+            class="job-card"
+            data-location="San Francisco, CA"
+            data-type="Contract"
+            data-description="Deliver a polished marketing site and component library for a Series A healthtech startup. Work hand-in-hand with brand and growth teams."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-healthplus.svg" alt="HealthPlus logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Senior UI Engineer (Contract)</h3>
+                <p class="company">HealthPlus</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill">San Francisco, CA</span>
+              <span class="pill pill-accent">Contract</span>
+            </p>
+            <p class="job-snippet">
+              Build a design system and marketing surfaces used across clinics and patient apps.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">San Francisco, CA · On-site</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+
+          <!-- JOB CARD 4 -->
+          <article
+            class="job-card"
+            data-location="Austin, TX"
+            data-type="Full-time"
+            data-description="Join a compact, high-output product team building workflows for internal tools used by thousands of employees. Strong focus on performance and DX."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-techpulse.svg" alt="TechPulse Labs logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Product Engineer</h3>
+                <p class="company">TechPulse Labs</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill">Austin, TX</span>
+              <span class="pill pill-primary">Full-time</span>
+            </p>
+            <p class="job-snippet">
+              Ship end-to-end features across the stack with measurable impact on internal tools.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">Austin, TX · Hybrid</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+
+          <!-- JOB CARD 5 -->
+          <article
+            class="job-card"
+            data-location="Remote"
+            data-type="Part-time"
+            data-description="Collaborate with founders to validate early product hypotheses and ship polished MVP experiences. Ideal for experienced ICs looking for flexible hours."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-finpath.svg" alt="FinPath logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Staff Frontend Consultant</h3>
+                <p class="company">Stealth Fintech</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill pill-remote">Remote</span>
+              <span class="pill">Part-time</span>
+            </p>
+            <p class="job-snippet">
+              Help define architecture and coding standards for an early-stage fintech product.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">Remote · US time zones</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+
+          <!-- JOB CARD 6 -->
+          <article
+            class="job-card"
+            data-location="London, UK"
+            data-type="Full-time"
+            data-description="Lead web experiences for a global health platform. Youll work cross-functionally with clinicians, researchers, and product teams."
+          >
+            <div class="job-card-header">
+              <img src="assets/images/company-healthplus.svg" alt="HealthPlus logo" class="job-logo" />
+              <div>
+                <h3 class="job-title">Lead Frontend Architect</h3>
+                <p class="company">HealthPlus</p>
+              </div>
+            </div>
+            <p class="job-meta">
+              <span class="pill">London, UK</span>
+              <span class="pill pill-primary">Full-time</span>
+            </p>
+            <p class="job-snippet">
+              Define patterns, standards, and tooling for a suite of patient and clinician apps.
+            </p>
+            <div class="job-footer">
+              <span class="job-location">London, UK · Hybrid</span>
+              <button type="button" class="btn-link job-details-btn">View details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- JOB DETAILS MODAL -->
+  <div class="modal-overlay" id="job-modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="job-modal-title">
+      <button class="modal-close" id="job-modal-close" aria-label="Close details">&times;</button>
+      <h2 id="job-modal-title">Job title</h2>
+      <p class="modal-company-location">
+        <span id="job-modal-company"></span>
+        <span class="dot">·</span>
+        <span id="job-modal-location"></span>
+      </p>
+      <p id="job-modal-description" class="modal-description"></p>
+      <p class="modal-note">This is a frontend-only demo. Application flows are intentionally disabled.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>9 <span id="current-year"></span> JobDashboard. All rights reserved.</p>
+      <p class="footer-meta">Browse interactive job listings and filters built with vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

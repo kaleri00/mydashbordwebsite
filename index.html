@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Dashboard | Modern Recruiter & Job Search</title>
+  <meta name="description" content="Interactive job listing dashboard for recruiters and candidates. Search, filter and explore curated roles.">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">JD</span>
+        <span class="brand-text">
+          <span class="brand-title">JobDashboard</span>
+          <span class="brand-subtitle">Recruiter & Talent Hub</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hiring made simple · Careers made smarter</p>
+          <h1>Modern Job Dashboard for Recruiters & Top Talent</h1>
+          <p class="hero-subtitle">
+            Discover curated opportunities, track candidates, and streamline your hiring workflowall from a clean, responsive dashboard.
+          </p>
+
+          <div class="hero-actions">
+            <a href="jobs.html" class="btn btn-primary" target="_blank">Browse Open Roles</a>
+            <a href="#contact" class="btn btn-outline" target="_blank">Talk to Our Team</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <span class="meta-number">120+</span>
+              <span class="meta-label">Live positions</span>
+            </div>
+            <div>
+              <span class="meta-number">65</span>
+              <span class="meta-label">Companies hiring</span>
+            </div>
+            <div>
+              <span class="meta-number">3x</span>
+              <span class="meta-label">Faster shortlisting</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Quick access">
+          <h2>Quick links</h2>
+          <p class="hero-panel-text">Jump straight into jobs that match your focus.</p>
+          <div class="quick-links">
+            <a href="jobs.html#jobs" class="quick-link" target="_blank">
+              <span class="quick-link-title">Frontend & UX</span>
+              <span class="quick-link-meta">Design-first web roles</span>
+            </a>
+            <a href="jobs.html#jobs" class="quick-link" target="_blank">
+              <span class="quick-link-title">Engineering Leadership</span>
+              <span class="quick-link-meta">Lead squads & teams</span>
+            </a>
+            <a href="jobs.html#jobs" class="quick-link" target="_blank">
+              <span class="quick-link-title">Remote-friendly</span>
+              <span class="quick-link-meta">Work from anywhere</span>
+            </a>
+            <a href="jobs.html#jobs" class="quick-link" target="_blank">
+              <span class="quick-link-title">Early-stage Startups</span>
+              <span class="quick-link-meta">Build from zero to one</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS / FEATURES -->
+    <section class="section features">
+      <div class="container">
+        <header class="section-header">
+          <h2>Why teams use JobDashboard</h2>
+          <p>Everything you need to manage roles, candidates, and pipelines in one place.</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Curated job listings</h3>
+            <p>High-signal roles onlyfilter by location, job type, and more with instant results.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Recruiter-friendly views</h3>
+            <p>Glanceable cards and structured data so you never lose track of your top candidates.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Built for every device</h3>
+            <p>Responsive by design. Review roles and candidates from desktop, tablet, or phone.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <header class="section-header align-left">
+            <h2>Contact our team</h2>
+            <p>Have a role to fill or looking for your next move? Reach out and well respond within one business day.</p>
+          </header>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> engrrabdulkhaliq@gmail.com</li>
+            <li><strong>Phone:</strong> +1 (555) 012-3456</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" autocomplete="off">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Recruiter" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="role">Im interested in</label>
+            <select id="role" name="role">
+              <option value="hiring">Hiring talent</option>
+              <option value="job-seeker">Finding a new role</option>
+              <option value="partnerships">Partnerships</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share a bit about what youre looking for."></textarea>
+          </div>
+          <!-- <p class="form-helper">This is a demo dashboard  form submission is disabled.</p> -->
+          <button type="button" class="btn btn-primary btn-full" disabled>Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+     <p>© 2025 Abdulkhalq. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
